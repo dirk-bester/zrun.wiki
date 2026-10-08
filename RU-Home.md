@@ -1,1 +1,1 @@
-* [RU-Daily](RU-Daily)
+* [Daily](RU-Daily)
