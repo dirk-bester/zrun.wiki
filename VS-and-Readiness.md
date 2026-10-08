@@ -2,7 +2,7 @@
 
 * Click on the round blue time building in your base to switch between local and server time. It announces some events as well. Click local time.
 * Click the VS button.
-** Look at the tabs, it currently shows today’s tasks that give points.
+*  Look at the tabs, it currently shows today’s tasks that give points.
 ** Select Details. It lets you pick another day and see the tasks for it.
 * Click the Incidents button. If necessary scroll the tabs at the top left to Mission Readiness.
 ** It shows the tasks for a 4 hour period you are in.
