@@ -1,1 +1,1 @@
-* [Daily](RU-Daily)
+* [Ежедневно](RU-Daily)
