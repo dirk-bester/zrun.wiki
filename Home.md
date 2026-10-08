@@ -1,7 +1,12 @@
-Welcome to the zrun wiki!
 
-* [[Basic Daily Loop]]
+| | | | |
+| :---: | :---: | :---: | :---: |
+| 🇺🇸 [English](Home) | 🇪🇸 [Español](ES-Home) | 🇫🇷 [Français](FR-Home) | 🇰🇷 [한국인](KR-Home)
+| 🇯🇵 [日本語](JA-Home) | 🇨🇳 [中文](ZH-Home) | 🇩🇪 [Deutsch](DE-Home) |
+
+
+* [[Daily]]
 * [[VS and Readiness]]
-* [[Farming Tough Mobs]]
-* [[Dominator Event]]
+* [[Watchers]]
+* [[Dominator]]
 * [[Zombie Siege]]
